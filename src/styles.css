@@ -1,4 +1,4 @@
-```css
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
 :root{font-family:'DM Sans',sans-serif;color:#211d1b;background:#f5f1eb;font-synthesis:none;text-rendering:optimizeLegibility}
 *{box-sizing:border-box}
@@ -210,4 +210,4 @@ footer{padding:50px 7% 0}
 .admin-row small{max-width:220px}
 .play-bottom>div{flex-direction:row;gap:10px}
 }
-```
+
